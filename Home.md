@@ -11,4 +11,4 @@ Bienvenidos al proyecto 1 de Inteligencia de negocios.
 - Link del video: [Proyecto 1 ](https://web.microsoftstream.com/video/ff3d7bfa-5441-43f1-8e1e-adbf770519df)
 - Link de la carpeta con los modelos hechos: [Carpeta en Google Drive](https://drive.google.com/drive/folders/1z-pSiAJ4KZDZ5rRsKtbac4461OoubWPx?usp=sharing)
 ## Entregable 2
-- Pipeline para el funcionamiento del API [Carpeta en Google Drive](https://drive.google.com/drive/folders/1z-pSiAJ4KZDZ5rRsKtbac4461OoubWPx?usp=sharing)
+- Pipeline para el funcionamiento del API [Carpeta en Google Drive](https://drive.google.com/drive/folders/1Iy3R2m5x9ajNXuJDzAyD47J1q9exPiVj?usp=share_link)
