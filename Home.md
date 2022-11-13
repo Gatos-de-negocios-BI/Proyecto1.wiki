@@ -10,3 +10,5 @@ Bienvenidos al proyecto 1 de Inteligencia de negocios.
 - Documento: [Proyecto - Entrega 1.pdf](https://github.com/Gatos-de-negocios-BI/Proyecto1/files/9835189/Proyecto.-.Entrega.1.pdf)
 - Link del video: [Proyecto 1 ](https://web.microsoftstream.com/video/ff3d7bfa-5441-43f1-8e1e-adbf770519df)
 - Link de la carpeta con los modelos hechos: [Carpeta en Google Drive](https://drive.google.com/drive/folders/1z-pSiAJ4KZDZ5rRsKtbac4461OoubWPx?usp=sharing)
+## Entregable 2
+- Pipeline para el funcionamiento del API [Carpeta en Google Drive](https://drive.google.com/drive/folders/1z-pSiAJ4KZDZ5rRsKtbac4461OoubWPx?usp=sharing)
