@@ -12,3 +12,7 @@ Bienvenidos al proyecto 1 de Inteligencia de negocios.
 - Link de la carpeta con los modelos hechos: [Carpeta en Google Drive](https://drive.google.com/drive/folders/1z-pSiAJ4KZDZ5rRsKtbac4461OoubWPx?usp=sharing)
 ## Entregable 2
 - Pipeline para el funcionamiento del API [Carpeta en Google Drive](https://drive.google.com/drive/folders/1Iy3R2m5x9ajNXuJDzAyD47J1q9exPiVj?usp=share_link)
+- Datos limpios: [Datos limpios en drive](https://drive.google.com/file/d/1uNcitwAVrAtIL9cVhfOMlGj1aFAFJ-jH/view?usp=sharing)
+- Link de la aplicación en funcionamiento: [Reddit View](http://35.197.59.17/)
+- Documento: [Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_galeanoc1_uniandes_edu_co/EQ39zTDQtulCj1CLueI20xwBLK42NpSX7EN--XxtsrnxOg?e=D8e4sA)
+- Link del video: [Proyecto 1 Etapa 2 - Aplicación Video](https://youtu.be/0HJC-sUvCdo)
